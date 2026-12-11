@@ -38,7 +38,11 @@ Si `FLOW_URL` está vacío, la página funciona en **modo demo**: guarda todo en
 | Autorización y leyenda legal | Ley 1581 de 2012 y Decreto 1377 de 2013; SG-SST (Decreto 1072 de 2015) | Aviso de privacidad simplificado según la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (vigente desde el 21 de marzo de 2025); derechos ARCO |
 | Dirección del responsable | La de la sede de la tablet | La de la sede de la tablet |
 
+**Cómo se elige la sede:** la primera vez que se abre la página en una tablet, aparece la pantalla "¿En qué sede está esta tablet?" con las sedes agrupadas por país. La tablet la recuerda. Para cambiarla, toca la etiqueta de la sede en el encabezado (arriba a la derecha). También se puede fijar desde el enlace con `?sede=...`.
+
 La página envía `pais` en cada solicitud, para que el flujo guarde en la lista correcta.
+
+**"MODO DEMO"** aparece mientras `FLOW_URL` esté vacío en `config.js`. Desaparece al pegar la URL del flujo de Power Automate.
 
 ---
 
