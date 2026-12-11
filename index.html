@@ -116,6 +116,8 @@
   footer.legal strong { color: var(--primario); }
   footer.legal a { color: var(--primario); font-weight: 600; }
   footer.legal p { margin: 0 0 6px; }
+  .cambiar-sede { text-align: center; margin-top: 22px; font-size: .9rem; color: var(--suave); }
+  .cambiar-sede .btn-link { margin-left: 8px; text-decoration: underline; }
   .chip-sede { cursor: pointer; border: 0; font: inherit; color: #fff; }
   .chip-sede:hover { background: rgba(255,255,255,.28); }
   .selector-sede h2 { text-align: center; margin: 10px 0 4px; }
@@ -176,6 +178,10 @@
     <div class="inicio">
       <button class="gran-boton entrada" onclick="irIngreso()">Registrar ingreso<small>Proveedores, visitantes y contratistas</small></button>
       <button class="gran-boton salida" onclick="irSalida()">Registrar salida<small id="txtBtnSalida">Busca tu registro por cédula</small></button>
+    </div>
+    <div class="cambiar-sede">
+      <span id="txtSedeActual"></span>
+      <button type="button" class="btn-link" onclick="irSelectorSede()">Cambiar sede</button>
     </div>
   </section>
 
@@ -394,6 +400,7 @@
   }
   $("lblSede").textContent = SEDE_ELEGIDA ? "Sede " + sede + " · " + SEDE.pais + "  ▾" : "Elegir sede  ▾";
   document.documentElement.lang = IDIOMA;
+  $("txtSedeActual").textContent = "Esta tablet está configurada para " + sede + " (" + SEDE.pais + ").";
   if (DEMO) $("lblDemo").hidden = false;
 
   // ---------- reloj ----------
